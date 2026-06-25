@@ -1,0 +1,14 @@
+{
+  "name": "tencent-meeting-transcript-exporter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "批量导出腾讯会议云录制逐字稿的本地自动化工具",
+  "main": "export-transcripts.js",
+  "scripts": {
+    "start": "node export-transcripts.js",
+    "diagnose": "node export-transcripts.js --diagnose"
+  },
+  "dependencies": {
+    "playwright-core": "^1.45.3"
+  }
+}

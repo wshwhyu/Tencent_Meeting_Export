@@ -1,0 +1,57 @@
+{
+  "startUrl": "https://meeting.tencent.com/user-center/recording",
+  "outputDir": "exports",
+  "browser": {
+    "headless": false,
+    "channel": "msedge",
+    "executablePath": ""
+  },
+  "limits": {
+    "maxRecordings": 0,
+    "maxPages": 0,
+    "maxScrollRounds": 80,
+    "afterActionDelayMs": 900,
+    "downloadTimeoutMs": 120000,
+    "formatDialogTimeoutMs": 15000,
+    "menuRetryAttempts": 8,
+    "menuRetryDelayMs": 1200
+  },
+  "uiText": {
+    "transcriptEntry": [
+      "逐字稿",
+      "文字记录",
+      "会议记录",
+      "智能纪要",
+      "纪要"
+    ],
+    "exportButtons": [
+      "另存为",
+      "导出",
+      "下载",
+      "复制全文",
+      "复制全部"
+    ],
+    "saveAsButtons": [
+      "另存为"
+    ],
+    "downloadLocalItems": [
+      "下载至本地"
+    ],
+    "transcriptTextItems": [
+      "逐字稿文本"
+    ],
+    "wordFormatOptions": [
+      "Word 文档",
+      "Word文档",
+      "word 文档",
+      "word文档"
+    ],
+    "finalDownloadButtons": [
+      "下载"
+    ],
+    "backButtons": [
+      "返回",
+      "回到列表"
+    ]
+  }
+}
